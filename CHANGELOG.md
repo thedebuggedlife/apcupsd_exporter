@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.3](https://github.com/thedebuggedlife/apcupsd_exporter/compare/v0.6.2...v0.6.3) (2026-11-28)
+
+
+### Bug Fixes
+
+* **deps:** Bump distroless/static-debian13 from `aafe993` to `8ce6dd8` ([#37](https://github.com/thedebuggedlife/apcupsd_exporter/issues/37)) ([61da2e3](https://github.com/thedebuggedlife/apcupsd_exporter/commit/61da2e3265511883d25b85f2a2255669763ee4e4))
+
 ## [0.6.2](https://github.com/thedebuggedlife/apcupsd_exporter/compare/v0.6.1...v0.6.2) (2026-11-14)
 
 
