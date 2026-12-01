@@ -1,7 +1,6 @@
 {
   "worktree": {
-    "setup": "go mod download",
-    "teardown": "scripts/lumen-prune.sh \"$PASEO_WORKTREE_PATH\" || true"
+    "setup": "go mod download"
   },
   "scripts": {
     "test": {
