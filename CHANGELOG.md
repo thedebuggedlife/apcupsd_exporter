@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.4](https://github.com/thedebuggedlife/apcupsd_exporter/compare/v0.6.3...v0.6.4) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps:** bump Go to 1.27.5 ([#41](https://github.com/thedebuggedlife/apcupsd_exporter/issues/41)) ([f98a6d7](https://github.com/thedebuggedlife/apcupsd_exporter/commit/f98a6d705882fc615de14e1c816180aacb0ca0e5))
+
 ## [0.6.3](https://github.com/thedebuggedlife/apcupsd_exporter/compare/v0.6.2...v0.6.3) (2026-11-28)
 
 
