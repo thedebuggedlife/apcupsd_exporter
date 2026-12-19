@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.5](https://github.com/thedebuggedlife/apcupsd_exporter/compare/v0.6.4...v0.6.5) (2026-12-19)
+
+
+### Bug Fixes
+
+* **deps:** Bump golang from `523e75d` to `0927a69` ([#43](https://github.com/thedebuggedlife/apcupsd_exporter/issues/43)) ([36a9340](https://github.com/thedebuggedlife/apcupsd_exporter/commit/36a9340bb97e13f2d16bdf4f2ece94a27fe6cd82))
+
 ## [0.6.4](https://github.com/thedebuggedlife/apcupsd_exporter/compare/v0.6.3...v0.6.4) (2026-12-09)
 
 
